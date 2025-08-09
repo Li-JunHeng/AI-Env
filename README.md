@@ -43,16 +43,16 @@
 
 ## 命令概述
 
-| 命令                      | 说明                                                         |
-|--------------------------|--------------------------------------------------------------|
-| `use <provider> <profile>` | 根据指定配置输出 `export` 指令，provider 为 `openai` 或 `anthropic` |
-| `off [provider|all]`      | 输出 `unset` 指令，清理变量                                   |
-| `list [provider]`         | 列出已有的配置文件                                           |
-| `new <provider> <profile>`| 创建新的配置模板文件                                         |
-| `edit <provider> <profile>`| 使用 `$EDITOR` 编辑配置文件                                  |
-| `show`                    | 显示当前激活的配置及遮罩后的变量                             |
-| `path`                    | 打印配置目录（默认为 `~/.config/ai-env`）                   |
-| `config`                  | 自动将 `ai-env` 函数安装到 shell 配置文件                   |
+| 命令                          | 说明                                                        |
+|-----------------------------|-------------------------------------------------------------|
+| `use <provider> <profile>`  | 根据指定配置输出 `export` 指令，provider 为 `openai` 或 `anthropic` |
+| `off [provider/all]`        | 输出 `unset` 指令，清理变量                                   |
+| `list [provider]`           | 列出已有的配置文件                                          |
+| `new <provider> <profile>`  | 创建新的配置模板文件                                        |
+| `edit <provider> <profile>` | 使用 `$EDITOR` 编辑配置文件                                 |
+| `show`                      | 显示当前激活的配置及遮罩后的变量                            |
+| `path`                      | 打印配置目录（默认为 `~/.config/ai-env`）                  |
+| `config`                    | 自动将 `ai-env` 函数安装到 shell 配置文件                  |
 
 ## 配置文件管理
 
